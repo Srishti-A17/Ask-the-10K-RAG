@@ -1,0 +1,9 @@
+pymupdf
+rank_bm25
+numpy
+pandas
+pyarrow
+datasets
+huggingface_hub
+llama-cpp-python
+matplotlib

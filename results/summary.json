@@ -1,0 +1,48 @@
+{
+  "retrieval_questions": 150,
+  "answer_questions": 60,
+  "retrieval_hit_at_k": {
+    "1": {
+      "bm25": 0.16,
+      "bm25+expansion": 0.16,
+      "hybrid": 0.167,
+      "hybrid+expansion": 0.167
+    },
+    "3": {
+      "bm25": 0.233,
+      "bm25+expansion": 0.227,
+      "hybrid": 0.227,
+      "hybrid+expansion": 0.273
+    },
+    "5": {
+      "bm25": 0.253,
+      "bm25+expansion": 0.267,
+      "hybrid": 0.287,
+      "hybrid+expansion": 0.34
+    },
+    "10": {
+      "bm25": 0.32,
+      "bm25+expansion": 0.367,
+      "hybrid": 0.367,
+      "hybrid+expansion": 0.453
+    }
+  },
+  "answer_context_hit_at_4": 0.317,
+  "accuracy": {
+    "rag": 0.233,
+    "closed_book": 0.1
+  },
+  "accuracy_by_type": {
+    "rag": {
+      "domain-relevant": 0.2,
+      "metrics-generated": 0.25,
+      "novel-generated": 0.25
+    },
+    "closed": {
+      "domain-relevant": 0.2,
+      "metrics-generated": 0.05,
+      "novel-generated": 0.05
+    }
+  },
+  "median_seconds_per_question": 52.6
+}

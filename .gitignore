@@ -1,0 +1,12 @@
+models/
+*.gguf
+*.pdf
+*.sqlite
+*.zip
+__pycache__/
+*.log
+data/pdfs
+data/dev_databases
+data/index/
+data/bgl.txt
+data/history.parquet
